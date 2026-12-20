@@ -1,0 +1,20 @@
+{
+  "name": "mns",
+  "package": "aliyun-mns-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة mns للغة APL",
+  "description": "مكتبة mns للغة APL. كلمات عربية للغة APL تلف حزمة mns.",
+  "entry": "mns_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-mns-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mns"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mns"
+}
